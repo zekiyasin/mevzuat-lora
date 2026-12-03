@@ -1,0 +1,37 @@
+# QLoRA on a 4-bit Qwen3-4B with mlx-lm (Apple Silicon).
+# Run: uv run python -m mlx_lm lora -c lora_config.yaml
+model: mlx-community/Qwen3-4B-Instruct-2507-4bit
+train: true
+data: data/sft
+adapter_path: adapters/qwen3-4b
+fine_tune_type: lora
+
+# Loss only on the assistant answer: the model should learn to *write* cited
+# answers, not to reproduce the law articles it is given.
+mask_prompt: true
+
+num_layers: 36            # all transformer blocks of Qwen3-4B
+lora_parameters:
+  keys: ["self_attn.q_proj", "self_attn.k_proj", "self_attn.v_proj", "self_attn.o_proj",
+         "mlp.gate_proj", "mlp.up_proj", "mlp.down_proj"]
+  rank: 16
+  scale: 2.0              # alpha / rank = 32 / 16
+  dropout: 0.05
+
+batch_size: 2
+grad_accumulation_steps: 4  # effective batch 8
+iters: 1312                 # micro-batches: 2 epochs x 1,312 examples / batch 2 (= 328 optimizer updates)
+learning_rate: 1.0e-4
+lr_schedule:
+  name: cosine_decay
+  warmup: 20               # schedule counts optimizer updates, not micro-batches
+  arguments: [1.0e-4, 328, 1.0e-6]
+optimizer: adamw
+max_seq_length: 5120
+grad_checkpoint: true
+
+steps_per_report: 20
+steps_per_eval: 328
+val_batches: -1
+save_every: 328
+seed: 0

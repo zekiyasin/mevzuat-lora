@@ -1,0 +1,20 @@
+731 articles (58 held out for test)
+created batch msgbatch_01AKwUjkeWyBhTKS4J8xxtz8 with 739 requests
+  ended: processing 0, ok 739, err 0
+739/739 ok · tokens in 664,183 out 144,010 · ≈ $2.77 (batch price)
+wrote 1622 questions -> /Users/zekiyasinkocyigit/Desktop/personal/mevzuat-lora/data/questions.jsonl
+W1202 23:16:00.755000 81235 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+  200/1622
+  400/1622
+  600/1622
+  800/1622
+  1000/1622
+  1200/1622
+  1400/1622
+  1600/1622
+wrote 1622 -> /Users/zekiyasinkocyigit/Desktop/personal/mevzuat-lora/data/contexts.jsonl  {'source_in_topk': 1137, 'dropped': 126, 'answerable': 1462}
+created batch msgbatch_017jgpuhJpSKDms3qJ4Bxc5o with 1622 requests
+  ended: processing 0, ok 1622, err 0
+1622/1622 ok · tokens in 4,421,776 out 762,032 · ≈ $16.46 (batch price)
+teacher answers: {'refusal': 332, 'answer': 1040, 'quote not verbatim': 241, 'citation not in context': 8, 'no citation': 1}
+train 1197 · valid 66 · test 109  (system prompt 844 chars)

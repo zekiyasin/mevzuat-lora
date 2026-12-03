@@ -1,0 +1,18 @@
+[project]
+name = "mevzuat-lora"
+version = "0.1.0"
+description = "QLoRA fine-tune of Qwen3-4B on Claude-distilled, citation-grounded Turkish legal QA (MLX)"
+readme = "README.md"
+authors = [
+    { name = "zekiyasin", email = "zeki.kocyigit.2002@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.16.0",
+    "mlx-lm>=0.32.2",
+    "python-dotenv>=1.2.4",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"

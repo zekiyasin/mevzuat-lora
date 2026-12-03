@@ -1,0 +1,35 @@
+{"qid": "q01", "question": "Deneme süresi en fazla kaç ay olabilir?", "gold": ["İşK m.15"], "articles": ["4857-15", "6098-433", "4857-8", "4857-17", "4857-ek-3"]}
+{"qid": "q02", "question": "Bir yılını doldurmuş işçi kaç gün yıllık izin hak eder?", "gold": ["İşK m.53"], "articles": ["4857-53", "4857-54", "4857-ek-3", "4857-56", "6098-422"]}
+{"qid": "q03", "question": "Haftada en fazla kaç saat çalıştırılabilirim?", "gold": ["İşK m.63"], "articles": ["4857-63", "4857-41", "4857-76", "4857-71", "4857-43"]}
+{"qid": "q04", "question": "İşveren beni işten çıkarmadan kaç hafta önce haber vermek zorunda?", "gold": ["İşK m.17"], "articles": ["4857-17", "4857-25", "6098-432", "4857-19", "4857-24"]}
+{"qid": "q05", "question": "Fazla mesai saatleri için ücret yüzde kaç zamlı ödenir?", "gold": ["İşK m.41"], "articles": ["4857-41", "6098-402", "6098-398", "4857-42", "4857-43"]}
+{"qid": "q06", "question": "Hamile işçi doğumdan önce ve sonra toplam kaç hafta izin kullanabilir?", "gold": ["İşK m.74"], "articles": ["4857-74", "4857-ek-2", "4857-55", "4857-46", "4857-63"]}
+{"qid": "q07", "question": "İşçi hangi durumlarda iş sözleşmesini bildirim süresi beklemeden hemen feshedebilir?", "gold": ["İşK m.24"], "articles": ["4857-24", "4857-25", "4857-26", "4857-19", "4857-17"]}
+{"qid": "q08", "question": "Haksız yere işten çıkarıldım, işe iade için kaç gün içinde arabulucuya başvurmalıyım?", "gold": ["İşK m.20"], "articles": ["4857-20", "4857-21", "4857-17", "4857-26", "4857-25"]}
+{"qid": "q09", "question": "Maaşım zamanında yatmazsa çalışmayı bırakabilir miyim?", "gold": ["İşK m.34"], "articles": ["4857-24", "4857-25", "4857-34", "6098-438", "4857-17"]}
+{"qid": "q10", "question": "Gece çalışması en fazla kaç saat olabilir?", "gold": ["İşK m.69"], "articles": ["4857-69", "4857-41", "4857-73", "4857-63", "4857-104"]}
+{"qid": "q11", "question": "Ev sahibi kirayı her yıl en fazla ne kadar artırabilir?", "gold": ["TBK m.344"], "articles": ["6098-344", "6098-gecici-2", "6098-gecici-1", "6098-345", "6098-351"]}
+{"qid": "q12", "question": "Kiracı kirayı ödemezse ev sahibi sözleşmeyi nasıl feshedebilir?", "gold": ["TBK m.315"], "articles": ["6098-315", "6098-330", "6098-352", "6098-329", "6098-316"]}
+{"qid": "q13", "question": "Ev kiralarken depozito en fazla kaç aylık kira olabilir?", "gold": ["TBK m.342"], "articles": ["6098-342", "6098-315", "6098-344", "6098-gecici-2", "6098-347"]}
+{"qid": "q14", "question": "Bir alacak kaç yıl sonra zamanaşımına uğrar?", "gold": ["TBK m.146"], "articles": ["6098-146", "6098-149", "4721-602", "6098-147", "6098-152"]}
+{"qid": "q15", "question": "Birine kusurlu ve hukuka aykırı şekilde zarar veren kişi tazmin etmek zorunda mı?", "gold": ["TBK m.49"], "articles": ["6098-49", "6098-114", "6098-61", "6102-632", "6098-128"]}
+{"qid": "q16", "question": "Evli biri kefil olurken eşinin izni gerekir mi?", "gold": ["TBK m.584"], "articles": ["6098-584", "6098-603", "6098-583", "6098-582", "6098-586"]}
+{"qid": "q17", "question": "Satın aldığım üründe sonradan gizli bir ayıp çıktı, satıcıya karşı hangi haklarım var?", "gold": ["TKHK m.11", "TBK m.227"], "articles": ["6502-11", "6502-15", "6098-227", "6098-228", "6098-475"]}
+{"qid": "q18", "question": "Eşim beni aldattı, bu boşanma sebebi olur mu?", "gold": ["TMK m.161"], "articles": ["4721-161", "4721-162", "4721-167", "4721-163", "4721-252"]}
+{"qid": "q19", "question": "Türkiye'de kaç yaşında evlenilebilir?", "gold": ["TMK m.124"], "articles": ["4721-124", "4721-11", "4721-306", "4721-307", "4721-132"]}
+{"qid": "q20", "question": "Evlilikte mal paylaşımında kanuni mal rejimi nedir?", "gold": ["TMK m.202"], "articles": ["4721-212", "4721-202", "4721-179", "4721-228", "4721-214"]}
+{"qid": "q21", "question": "Mirasta saklı paylı mirasçılar kimlerdir?", "gold": ["TMK m.506"], "articles": ["4721-506", "4721-499", "4721-497", "4721-613", "4721-496"]}
+{"qid": "q22", "question": "Kaç yaşında reşit olunur?", "gold": ["TMK m.11"], "articles": ["4721-11", "4721-12", "4721-124", "4721-307", "4721-308"]}
+{"qid": "q23", "question": "Kişisel verilerde açık rıza ne demek?", "gold": ["KVKK m.3"], "articles": ["6698-3", "6698-5", "6698-8", "6698-6", "6698-7"]}
+{"qid": "q24", "question": "Bir şirket müşterilerinin kişisel verilerini yurt dışındaki sunuculara aktarabilir mi?", "gold": ["KVKK m.9"], "articles": ["6698-9", "6698-8", "6698-5", "6698-3", "6698-6"]}
+{"qid": "q25", "question": "Bir şirketin hakkımda hangi verileri tuttuğunu öğrenme hakkım var mı?", "gold": ["KVKK m.11"], "articles": ["6698-11", "6698-10", "6698-12", "6698-5", "6698-13"]}
+{"qid": "q26", "question": "Sağlık ve din bilgisi gibi hassas veriler hangi şartlarda işlenebilir?", "gold": ["KVKK m.6"], "articles": ["6698-6", "6698-5", "6698-4", "6698-9", "6698-8"]}
+{"qid": "q27", "question": "İnternetten aldığım ürünü kaç gün içinde iade edebilirim?", "gold": ["TKHK m.48"], "articles": ["6502-48", "6502-49", "6502-50", "6502-47", "6502-18"]}
+{"qid": "q28", "question": "Yeni aldığım buzdolabının garanti süresi en az kaç yıl olmalı?", "gold": ["TKHK m.56"], "articles": ["6502-56", "6502-58", "6502-57A", "6502-57", "6502-4"]}
+{"qid": "q29", "question": "Anonim şirket tek bir kişiyle kurulabilir mi?", "gold": ["TTK m.338"], "articles": ["6102-338", "6102-569", "6102-329", "6102-585", "6102-330"]}
+{"qid": "q30", "question": "Limited şirket kurmak için en az ne kadar sermaye gerekir?", "gold": ["TTK m.580"], "articles": ["6102-580", "6102-332", "6102-573", "6102-585", "6102-gecici-15"]}
+{"qid": "q31", "question": "Çeki bankaya kaç gün içinde ibraz etmem gerekir?", "gold": ["TTK m.796"], "articles": ["6102-796", "6102-814", "6102-799", "6102-822", "6102-708"]}
+{"qid": "u01", "question": "Trafik cezasına nasıl itiraz edilir?", "gold": [], "articles": ["6502-77A", "6502-78", "6102-34", "6502-77", "6102-749"]}
+{"qid": "u02", "question": "Gelir vergisi beyannamesi hangi ay verilir?", "gold": [], "articles": ["6098-609", "6102-437", "4721-492", "6502-77", "4721-890"]}
+{"qid": "u03", "question": "Ehliyet almak için kaç yaşında olmak gerekir?", "gold": [], "articles": ["4721-502", "4721-124", "6698-gecici-2", "4857-71", "4721-417"]}
+{"qid": "u04", "question": "Askerlik yoklaması kaç yaşında yapılır?", "gold": [], "articles": ["4721-11", "4721-289", "4721-123", "6102-1153", "4721-602"]}

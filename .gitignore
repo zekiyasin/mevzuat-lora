@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+adapters/
+fused/
+data/batches/
+*.safetensors
+data/*-pilot*
+data/sft-pilot/
